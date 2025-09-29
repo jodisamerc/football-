@@ -1,0 +1,17 @@
+matches:
+  - id: 1
+    team_a: "Arsenal"
+    team_b: "Chelsea"
+    date: "2025-10-01"
+  - id: 2
+    team_a: "Liverpool"
+    team_b: "Manchester United"
+    date: "2025-10-02"
+
+rules:
+  - name: "Home Advantage"
+    description: "Predicts home team has a 55% chance to win."
+    type: "home_advantage"
+  - name: "Random"
+    description: "Randomly picks a winner."
+    type: "random"
